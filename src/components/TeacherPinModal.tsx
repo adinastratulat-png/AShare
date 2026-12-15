@@ -114,8 +114,7 @@ export const TeacherPinModal: React.FC<TeacherPinModalProps> = ({
               </p>
             ) : (
               <p className="mt-1.5 text-xs text-stone-500 dark:text-stone-400">
-                Cod PIN implicit pentru testare: <span className="font-mono font-semibold">1234</span>{' '}
-                (configurabil în <span className="font-mono">src/data/resources.ts</span>).
+                Modificările făcute aici se salvează doar în acest browser.
               </p>
             )}
           </div>

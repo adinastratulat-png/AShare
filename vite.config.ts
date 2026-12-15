@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Căi relative: site-ul merge pe GitHub Pages (adinastratulat-png.github.io/AShare/).
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
